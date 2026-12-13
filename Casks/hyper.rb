@@ -1,7 +1,7 @@
 cask "hyper" do
-  version "1.1.6"
-  sha256 "db6095047d85ac89f4b57c12048f04dd8b99953afa5f782dd8a382a1ea0d351a"
-  url "https://hyper-updates.s3.us-east-1.amazonaws.com/releases/Hyper-1.1.6.zip"
+  version "1.1.7"
+  sha256 "bc76a2cb5d73c7f942aee5271a9d52c957c64c1da7dd2b241aebf33dc6127f65"
+  url "https://hyper-updates.s3.us-east-1.amazonaws.com/releases/Hyper-1.1.7.zip"
   name "Hyper"
   desc "Hyper key remapping utility"
   homepage "https://usehyper.app"
